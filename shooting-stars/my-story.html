@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="my story ★ shooting stars" data-title-es="mi historia ★ shooting stars">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>my story ★ shooting stars</title>
+  <script>
+    /* pick the language before the page draws, so it never flickers */
+    try {
+      var l = localStorage.getItem("ss-lang") || (navigator.language || "").slice(0, 2);
+      if (l === "es") document.documentElement.lang = "es";
+    } catch (e) {}
+  </script>
+  <meta name="description" content="The story behind shooting stars, and a place to share yours.">
+  <meta name="theme-color" content="#2a0b45">
+  <link rel="icon" href="assets/img/sparkle.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/kiwisoda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-l="en">skip to content</span><span data-l="es">ir al contenido</span></a>
+  <header class="topbar page">
+    <a class="home-link" href="index.html">shooting stars</a>
+    <div class="topbar-right">
+      <nav aria-label="Main" data-i18n-attrs="aria-label" data-en-aria-label="Main" data-es-aria-label="Principal">
+        <ul>
+          <li><a href="my-story.html" aria-current="page"><span data-l="en">my story</span><span data-l="es">mi historia</span></a></li>
+          <li><a href="support.html"><span data-l="en">support</span><span data-l="es">apoyo</span></a></li>
+          <li><a href="self-care.html"><span data-l="en">self-care</span><span data-l="es">autocuidado</span></a></li>
+          <li><a href="healing.html"><span data-l="en">healing</span><span data-l="es">sanar</span></a></li>
+          <li><a href="awareness.html"><span data-l="en">awareness</span><span data-l="es">conciencia</span></a></li>
+          <li><a href="one-way-ticket.html"><span data-l="en">one way ticket</span><span data-l="es">boleto de ida</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <article class="story-card">
+      <h1><span data-l="en">my story</span><span data-l="es">mi historia</span></h1>
+      <details class="creator-story">
+        <summary>
+          <span class="creator-preview">
+            <span data-l="en"><strong>Hello! I'm Bia... lol.</strong><br>I originally moved to the US with the intention of staying. I got the opportunity to finish all my schooling there, staying with some members of my family.</span>
+            <span data-l="es"><strong>¡Hola! Soy Bia... jaja.</strong><br>Originalmente me mudé a Estados Unidos con la intención de quedarme. Tuve la oportunidad de terminar toda mi educación allí, quedándome con algunos miembros de mi familia.</span>
+          </span>
+          <span class="creator-expand">
+            <span data-l="en">read my full story</span>
+            <span data-l="es">leer mi historia completa</span>
+          </span>
+        </summary>
+
+        <div class="creator-story-body">
+          <p data-l="en">Nevertheless, after some time during my first year, my grandma (who had gone with me) and I got kicked out of the place by our own blood... sooooo, we moved into a house with a family we knew from school, and everything went... good!</p>
+          <p data-l="es">Sin embargo, después de un tiempo durante mi primer año, a mi abuela (que había ido conmigo) y a mí nos sacaron de la casa por nuestra propia sangre... asiiiii que nos mudamos a una casa con una familia que conocíamos del colegio, ¡y todo salió... bien!</p>
+
+          <p data-l="en">During my second year, my grandma and I found a home in a rented room with a nice family. We had our space, our routine... a place. But because of certain immigration mistakes involving my grandma, I ended up by myself and was forced to move into my best friend's house. And y'all can guess how it was... dealing with everything while trying to find a place and a person who could take me in for the rest of my school years.</p>
+          <p data-l="es">Durante mi segundo año, mi abuela y yo encontramos un hogar en una habitación alquilada con una familia amable. Teníamos nuestro espacio, nuestra rutina... un lugar. Pero por ciertos errores migratorios que involucraron a mi abuela, terminé sola y tuve que mudarme a la casa de mi mejor amiga. Y ustedes pueden imaginar cómo fue... lidiar con todo mientras intentaba encontrar un lugar y una persona que pudiera cuidarme durante el resto de mis años escolares.</p>
+
+          <p data-l="en">It was emotionally heavy. Because I put SO much effort into MY STUDIES. I genuinely thought that if I was perfect with my grades, I was perfect to stay, right? Heck no.</p>
+          <p data-l="es">Fue emocionalmente pesado. Porque puse MUCHÍSIMO esfuerzo en MIS ESTUDIOS. De verdad pensé que si tenía las mejores notas, era perfecta para quedarme, ¿cierto? Pues no.</p>
+
+          <p data-l="en">And once my parents (via video call) broke the news that I was going to have to return to Peru... I shattered. I actually became depressed and started developing some of the worst habits. I was grieving a life I had worked so hard to build, a future I had pictured for myself, and a place I had genuinely started calling home.</p>
+          <p data-l="es">Y una vez que mis padres (por videollamada) me dieron la noticia de que tendría que regresar a Perú... me rompí. De verdad caí en una depresión y empezaron a aparecer algunos de mis peores hábitos. Estaba llorando una vida que había trabajado tanto por construir, un futuro que me había imaginado y un lugar al que de verdad había empezado a llamar hogar.</p>
+
+          <p data-l="en">But wellllll, this is not a sob story!!</p>
+          <p data-l="es">Pero bieeeeen, ¡esto no es una historia triste!!</p>
+
+          <p data-l="en">NOW, a whole year after my return, I'm slowly adapting. Missing my life in the USA? Ofc. Sometimes I still wonder what things would've looked like if I had stayed. But I'm adapting, growing, and always trying to achieve more.</p>
+          <p data-l="es">AHORA, un año completo después de mi regreso, estoy adaptándome poco a poco. ¿Extraño mi vida en Estados Unidos? Por supuesto. A veces todavía me pregunto cómo habrían sido las cosas si me hubiera quedado. Pero me estoy adaptando, creciendo y siempre intentando lograr más.</p>
+
+          <p data-l="en">And if there's one thing I want other immigrant teenagers to take from my experience, it's this:</p>
+          <p data-l="es">Y si hay algo que quiero que otros adolescentes inmigrantes se lleven de mi experiencia, es esto:</p>
+
+          <p class="creator-message" data-l="en"><strong>You are SO much more than your immigration status, your academic achievements, or the circumstances you find yourself in.</strong></p>
+          <p class="creator-message" data-l="es"><strong>Eres MUCHÍSIMO más que tu situación migratoria, tus logros académicos o las circunstancias en las que te encuentras.</strong></p>
+
+          <p data-l="en">Please don't make the mistake of thinking you have to be perfect to deserve stability, opportunities, or a place to call home. You can work hard, do everything right, and STILL have things happen that are completely out of your control.</p>
+          <p data-l="es">Por favor, no cometas el error de pensar que tienes que ser perfecta para merecer estabilidad, oportunidades o un lugar al que llamar hogar. Puedes esforzarte, hacerlo todo bien y, AUN ASÍ, pueden pasar cosas que están completamente fuera de tu control.</p>
+
+          <p data-l="en">And that's okay. It doesn't mean you failed.</p>
+          <p data-l="es">Y está bien. No significa que hayas fallado.</p>
+
+          <p data-l="en">Don't let your circumstances convince you that your dreams are no longer worth pursuing. Maybe your path won't look the way you originally imagined. Maybe you'll have to start over somewhere you never expected to be. And maybe, just maybe, you'll discover that you are capable of rebuilding more than you ever thought.</p>
+          <p data-l="es">No dejes que tus circunstancias te convenzan de que tus sueños ya no valen la pena. Tal vez tu camino no se vea como lo habías imaginado originalmente. Tal vez tengas que empezar de nuevo en un lugar donde nunca esperaste estar. Y tal vez, solo tal vez, descubrirás que eres capaz de reconstruir mucho más de lo que jamás imaginaste.</p>
+
+          <p data-l="en">So, to anyone going through something similar: I see you. I know how exhausting it can be to constantly adapt, to worry about your future, and to feel like your entire life depends on decisions you don't even get to make.</p>
+          <p data-l="es">Así que, para cualquiera que esté pasando por algo parecido: te veo. Sé lo agotador que puede ser adaptarse constantemente, preocuparse por el futuro y sentir que toda tu vida depende de decisiones que ni siquiera te corresponde tomar.</p>
+
+          <p data-l="en">But please, don't lose yourself in the process.</p>
+          <p data-l="es">Pero por favor, no te pierdas en el proceso.</p>
+
+          <p data-l="en">Your story is SO much bigger than this chapter. And you deserve to live it.</p>
+          <p data-l="es">Tu historia es MUCHÍSIMO más grande que este capítulo. Y mereces vivirla.</p>
+          <button class="creator-collapse" type="button" data-collapse-story>
+            <span data-l="en">− collapse story</span>
+            <span data-l="es">− contraer historia</span>
+          </button>
+        </div>
+      </details>
+      <img class="cluster" src="assets/img/star-cluster.webp" alt="" width="425" height="753">
+    </article>
+
+    <h2 class="strip"><span data-l="en">tell us your story / support others</span><span data-l="es">cuenta tu historia / apoya a otros</span></h2>
+
+    <form class="story-form" novalidate data-story-form>
+      <p class="honeypot"><label>leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="field">
+        <label for="name"><span data-l="en">Name:</span><span data-l="es">Nombre:</span></label>
+        <input id="name" name="name" type="text" maxlength="40" autocomplete="off"
+               data-i18n-attrs="placeholder"
+               placeholder="a nickname (optional)"
+               data-en-placeholder="a nickname (optional)"
+               data-es-placeholder="un apodo (opcional)">
+      </div>
+
+      <div class="field stack">
+        <label class="field-label" for="story"><span data-l="en">Your story:</span><span data-l="es">Tu historia:</span></label>
+        <textarea id="story" name="story" maxlength="3000"
+                  data-i18n-attrs="placeholder"
+                  placeholder="where did you go? what did you carry with you? what would you tell someone who’s just arriving?"
+                  data-en-placeholder="where did you go? what did you carry with you? what would you tell someone who’s just arriving?"
+                  data-es-placeholder="¿a dónde fuiste? ¿qué llevaste contigo? ¿qué le dirías a alguien que recién llega?"></textarea>
+        <p class="hint"><span data-l="en">Leave the name blank to stay anonymous. Please don’t include your full name, school, address, or anything that could identify you or someone else.</span><span data-l="es">Deja el nombre vacío para quedar en anonimato. Por favor no incluyas tu nombre completo, colegio, dirección ni nada que pueda identificarte a ti o a otra persona.</span></p>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" name="share" value="yes">
+        <span><span data-l="en">Post my story on the wall so others can read it. (If you leave this unticked, only the shooting stars team will read it.)</span><span data-l="es">Publicar mi historia en el muro para que otros la lean. (Si no lo marcas, solo el equipo de shooting stars la leerá.)</span></span>
+      </label>
+
+      <div class="submit-row">
+        <img class="garland" src="assets/img/star-garland.svg" alt="" width="1200" height="130">
+        <button class="btn btn-plum" type="submit"><span data-l="en">submit ★</span><span data-l="es">enviar ★</span></button>
+        <img class="garland" src="assets/img/star-garland.svg" alt="" width="1200" height="130">
+      </div>
+      <p class="form-status" data-status aria-live="polite"></p>
+    </form>
+
+    <section class="stories-wall" aria-labelledby="wall-title">
+      <h2 id="wall-title"><span data-l="en">stories from other shooting stars</span><span data-l="es">historias de otras estrellas fugaces</span></h2>
+      <article class="wall-card testimony-card" data-testimony-card>
+        <header>
+          <strong>★ skittle</strong>
+          <span class="testimony-label"><span data-l="en">community testimony</span><span data-l="es">testimonio de la comunidad</span></span>
+        </header>
+        <p data-l="en">Because of my dad’s job, me and my family moved from Peru to Moscow, Russia, from early 2022—right as the invasion of Ukraine intensified—to early 2024. However, at least in Moscow, day-to-day life for many residents wasn’t largely affected by the conflict, so that wasn’t really what affected my stay in the country. My biggest issue was feeling isolated, only being able to speak to my friends from Peru during certain hours because of the time zones, having no friends in Russia and being unable to meet new people since I didn’t speak the language.
+
+I had initially planned to learn Russian, so apart from my at-home studies—a program from my home country where I just had to get assignments done based on the information my teachers sent me—my parents enrolled me in a Russian school in September 2022 so I could meet people and naturally pick up the language, but it didn’t go as planned... My classmates weren’t rude, but it was clear they didn’t know how to interact with me, and my poor social skills didn’t help... I ended up just feeling overwhelmed by having to go to school early, then come back home to work on my actual studies until late at night, so I gave up on going to Russian school and learning Russian altogether lol.
+
+I spent the next year focused on my actual studies—or on getting my assignments done at least. As a big procrastinator, I often had to stay up late just to finish my assignments, which was a pain. Once I came back to Peru, I felt the gap in education. Even though I technically passed those two school years, I didn’t learn a single thing during them, so it’s like I missed two years of education since my life was on pause during them.</p>
+        <p data-l="es">Por el trabajo de mi papá, mi familia y yo nos mudamos de Perú a Moscú, Rusia, desde comienzos de 2022—justo cuando la invasión de Ucrania se intensificaba—hasta comienzos de 2024. Sin embargo, al menos en Moscú, la vida diaria de muchos residentes no estuvo muy afectada por el conflicto, así que eso no fue realmente lo que afectó mi estadía en el país. Lo más difícil fue sentirme aislada: solo podía hablar con mis amigas de Perú en ciertas horas por las diferencias de horario, no tenía amigas en Rusia y no podía conocer gente nueva porque no hablaba el idioma.
+
+Al principio había planeado aprender ruso, así que además de mis estudios en casa—un programa de mi país de origen donde solo tenía que terminar tareas según la información que me enviaban mis profesores—mis padres me inscribieron en una escuela rusa en septiembre de 2022 para que pudiera conocer gente y aprender el idioma de forma natural, pero no salió como estaba planeado... Mis compañeros no eran groseros, pero era evidente que no sabían cómo interactuar conmigo, y mis pocas habilidades sociales no ayudaron... Terminé sintiéndome abrumada por tener que ir a la escuela temprano y luego regresar a casa para trabajar en mis estudios reales hasta tarde en la noche, así que abandoné por completo la escuela rusa y el aprendizaje del ruso, jaja.
+
+Pasé el siguiente año concentrada en mis estudios reales, o al menos en terminar mis tareas. Como soy muy procrastinadora, muchas veces tenía que quedarme despierta hasta tarde solo para poder terminar las tareas, y eso era horrible. Cuando regresé a Perú, sentí la diferencia en mi educación. Aunque técnicamente aprobé esos dos años escolares, no aprendí absolutamente nada durante ellos, así que fue como si hubiera perdido dos años de educación porque mi vida estuvo en pausa durante ese tiempo.</p>
+        <div class="story-reactions" role="group" aria-label="React to this testimony" data-i18n-attrs="aria-label" data-en-aria-label="React to this testimony" data-es-aria-label="Reaccionar a este testimonio">
+          <button type="button" class="story-reaction" data-reaction="relate" aria-pressed="false">
+            <span aria-hidden="true">♡</span>
+            <span data-l="en">I relate</span><span data-l="es">Me identifico</span>
+            <span class="reaction-count" data-reaction-count="relate">0</span>
+          </button>
+          <button type="button" class="story-reaction" data-reaction="understand" aria-pressed="false">
+            <span aria-hidden="true">✦</span>
+            <span data-l="en">I understand</span><span data-l="es">Te entiendo</span>
+            <span class="reaction-count" data-reaction-count="understand">0</span>
+          </button>
+          <button type="button" class="story-reaction" data-reaction="support" aria-pressed="false">
+            <span aria-hidden="true">★</span>
+            <span data-l="en">Sending support</span><span data-l="es">Te apoyo</span>
+            <span class="reaction-count" data-reaction-count="support">0</span>
+          </button>
+        </div>
+      </article>
+      <div class="wall" data-wall></div>
+    </section>
+  </main>
+
+  <dialog class="ss-dialog" id="crisis-dialog" aria-labelledby="crisis-title">
+    <h2 id="crisis-title"><span data-l="en">you matter so much ✦</span><span data-l="es">importas muchísimo ✦</span></h2>
+    <p data-l="en">What you wrote sounds really heavy, and you don’t have to carry it alone. Please talk to someone right now. Helplines are free, confidential, and there for exactly this.</p>
+    <p data-l="es">Lo que escribiste suena muy pesado, y no tienes que cargarlo en soledad. Por favor habla con alguien ahora mismo. Las líneas de ayuda son gratuitas, confidenciales y existen justo para esto.</p>
+    <p data-l="en" class="notice"><strong>If you’re in danger, call your local emergency number.</strong></p>
+    <p data-l="es" class="notice"><strong>Si estás en peligro, llama al número de emergencias de tu país.</strong></p>
+    <div class="dialog-actions">
+      <a class="btn btn-peach" href="support.html#hotlines"><span data-l="en">find a helpline now</span><span data-l="es">buscar una línea de ayuda</span></a>
+      <button class="btn btn-cream" type="button" data-safe-now><span data-l="en">I’m safe, this is about the past</span><span data-l="es">estoy a salvo, esto es del pasado</span></button>
+      <button class="btn btn-plum" type="button" data-close><span data-l="en">go back to my story</span><span data-l="es">volver a mi historia</span></button>
+    </div>
+    <p class="hint"><span data-l="en">We didn’t post your story. Your words are still in the box.</span><span data-l="es">No publicamos tu historia. Tus palabras siguen en el cuadro.</span></p>
+  </dialog>
+
+  <dialog class="ss-dialog" id="support-dialog" aria-labelledby="support-title">
+    <h2 id="support-title"><span data-l="en">thank you for trusting us ♡</span><span data-l="es">gracias por confiar en nosotros ♡</span></h2>
+    <p data-l="en">Your story touches on some heavy things, so the shooting stars team will read it first before it goes on the wall.</p>
+    <p data-l="es">Tu historia toca temas difíciles, así que el equipo de shooting stars la leerá antes de publicarla en el muro.</p>
+    <p data-l="en">You deserve support too. There are people and places ready to listen.</p>
+    <p data-l="es">Tú también mereces apoyo. Hay personas y lugares listos para escucharte.</p>
+    <div class="dialog-actions">
+      <a class="btn btn-peach" href="support.html"><span data-l="en">go to the support page</span><span data-l="es">ir a la página de apoyo</span></a>
+      <button class="btn btn-plum" type="button" data-close><span data-l="en">close</span><span data-l="es">cerrar</span></button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer page">
+    <p class="safety"><span data-l="en">In danger right now? Call your local emergency number. More help is on the <a href="support.html#hotlines">support page</a>.</span><span data-l="es">¿Estás en peligro ahora mismo? Llama al número de emergencias de tu país. Encuentra más ayuda en la <a href="support.html#hotlines">página de apoyo</a>.</span></p>
+    <p><span data-l="en">made with ♡ for every shooting star</span><span data-l="es">hecho con ♡ para cada estrella fugaz</span></p>
+    <p>© <span data-year>2026</span> shooting stars</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/moderation.js" defer></script>
+  <script src="assets/js/stories.js" defer></script>
+</body>
+</html>

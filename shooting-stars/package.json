@@ -1,0 +1,8 @@
+{
+  "name": "shooting-stars",
+  "private": true,
+  "description": "A support website for migrant teens",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.9"
+  }
+}

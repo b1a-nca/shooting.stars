@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="support ★ shooting stars" data-title-es="apoyo ★ shooting stars">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>support ★ shooting stars</title>
+  <script>
+    /* pick the language before the page draws, so it never flickers */
+    try {
+      var l = localStorage.getItem("ss-lang") || (navigator.language || "").slice(0, 2);
+      if (l === "es") document.documentElement.lang = "es";
+    } catch (e) {}
+  </script>
+  <meta name="description" content="Helplines, websites and ways to reach the shooting stars team.">
+  <meta name="theme-color" content="#2a0b45">
+  <link rel="icon" href="assets/img/sparkle.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/kiwisoda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-l="en">skip to content</span><span data-l="es">ir al contenido</span></a>
+  <header class="topbar page">
+    <a class="home-link" href="index.html">shooting stars</a>
+    <div class="topbar-right">
+      <nav aria-label="Main" data-i18n-attrs="aria-label" data-en-aria-label="Main" data-es-aria-label="Principal">
+        <ul>
+          <li><a href="my-story.html"><span data-l="en">my story</span><span data-l="es">mi historia</span></a></li>
+          <li><a href="support.html" aria-current="page"><span data-l="en">support</span><span data-l="es">apoyo</span></a></li>
+          <li><a href="self-care.html"><span data-l="en">self-care</span><span data-l="es">autocuidado</span></a></li>
+          <li><a href="healing.html"><span data-l="en">healing</span><span data-l="es">sanar</span></a></li>
+          <li><a href="awareness.html"><span data-l="en">awareness</span><span data-l="es">conciencia</span></a></li>
+          <li><a href="one-way-ticket.html"><span data-l="en">one way ticket</span><span data-l="es">boleto de ida</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="support-header page">
+    <img class="comet" src="assets/img/shooting-star.svg" alt="" width="420" height="380">
+    <h1 class="big-title"><span data-l="en">SUPPORT</span><span data-l="es">APOYO</span></h1>
+    <img class="garland" src="assets/img/star-garland.svg" alt="" width="1200" height="130">
+  </div>
+
+  <main id="main" class="page">
+    <div class="support-layout">
+      <div class="tabs" role="tablist" aria-orientation="vertical" data-i18n-attrs="aria-label"
+           aria-label="Kinds of support" data-en-aria-label="Kinds of support" data-es-aria-label="Tipos de apoyo">
+        <button class="btn btn-cream" role="tab" id="tab-hotlines" aria-controls="panel-hotlines" aria-selected="true"><span data-l="en">Helplines</span><span data-l="es">Líneas de ayuda</span></button>
+        <button class="btn btn-plum" role="tab" id="tab-websites" aria-controls="panel-websites" aria-selected="false" tabindex="-1"><span data-l="en">Websites</span><span data-l="es">Webs</span></button>
+        <button class="btn btn-peach" role="tab" id="tab-talk" aria-controls="panel-talk" aria-selected="false" tabindex="-1"><span data-l="en">Talk to us</span><span data-l="es">Háblanos</span></button>
+      </div>
+
+      <div class="panel-box">
+        <img class="hang" src="assets/img/hanging-stars.svg" alt="" width="320" height="300">
+
+        <section class="panel" id="panel-hotlines" role="tabpanel" aria-labelledby="tab-hotlines" tabindex="0">
+          <h2><span data-l="en">Helplines</span><span data-l="es">Líneas de ayuda</span></h2>
+          <p class="notice"><span data-l="en"><strong>If you or someone else is in danger right now, call your local emergency number.</strong></span><span data-l="es"><strong>Si tú u otra persona están en peligro ahora mismo, llama al número de emergencias de tu país.</strong></span></p>
+          <ul class="resource-list">
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇲🇽 </span><span data-l="en">Mexico</span><span data-l="es">México</span></summary>
+                <ul class="contact-list">
+                  <li><strong>DIF – Child Protection</strong> · <a href="tel:+525530032200"><span data-l="en">Call +52 55 3003 2200</span><span data-l="es">Llama al +52 55 3003 2200</span></a></li>
+                  <li><strong>Emergency</strong> · <a href="tel:911"><span data-l="en">Call 911</span><span data-l="es">Llama al 911</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇺🇸 </span><span data-l="en">United States</span><span data-l="es">Estados Unidos</span></summary>
+                <ul class="contact-list">
+                  <li><strong>National Runaway Safeline</strong> · <a href="tel:18007862929"><span data-l="en">Call 1-800-RUNAWAY (1-800-786-2929)</span><span data-l="es">Llama al 1-800-RUNAWAY (1-800-786-2929)</span></a></li>
+                  <li><strong>Crisis Text Line</strong> · <a href="sms:741741?body=HOME"><span data-l="en">Text HOME to 741741</span><span data-l="es">Envía HOME por mensaje de texto al 741741</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇨🇦 </span><span data-l="en">Canada</span><span data-l="es">Canadá</span></summary>
+                <ul class="contact-list">
+                  <li><strong>Kids Help Phone</strong> · <a href="tel:18006686868"><span data-l="en">Call 1-800-668-6868</span><span data-l="es">Llama al 1-800-668-6868</span></a></li>
+                  <li><strong>Kids Help Phone</strong> · <a href="sms:686868?body=CONNECT"><span data-l="en">Text CONNECT to 686868</span><span data-l="es">Envía CONNECT por mensaje de texto al 686868</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇬🇧 </span><span data-l="en">United Kingdom</span><span data-l="es">Reino Unido</span></summary>
+                <ul class="contact-list">
+                  <li><strong>Refugee Council</strong> · <a href="tel:08081753499"><span data-l="en">Call 0808 175 3499</span><span data-l="es">Llama al 0808 175 3499</span></a></li>
+                  <li><strong>Childline</strong> · <a href="tel:08001111"><span data-l="en">Call 0800 1111</span><span data-l="es">Llama al 0800 1111</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇦🇺 </span><span data-l="en">Australia</span><span data-l="es">Australia</span></summary>
+                <ul class="contact-list">
+                  <li><strong>Kids Helpline</strong> · <a href="tel:1800551800"><span data-l="en">Call 1800 55 1800</span><span data-l="es">Llama al 1800 55 1800</span></a></li>
+                  <li><strong>RACS</strong> · <a href="tel:+61283557227"><span data-l="en">Call 02 8355 7227</span><span data-l="es">Llama al 02 8355 7227</span></a></li>
+                  <li><strong>Youthlaw</strong> · <a href="tel:+61391139500"><span data-l="en">Call 03 9113 9500</span><span data-l="es">Llama al 03 9113 9500</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇪🇸 </span><span data-l="en">Spain</span><span data-l="es">España</span></summary>
+                <ul class="contact-list">
+                  <li><strong>ACNUR España</strong> · <a href="tel:+34910006910"><span data-l="en">Call 910 006 910</span><span data-l="es">Llama al 910 006 910</span></a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel" id="panel-websites" role="tabpanel" aria-labelledby="tab-websites" tabindex="0" hidden>
+          <h2><span data-l="en">Websites</span><span data-l="es">Webs</span></h2>
+          <ul class="resource-list">
+            <li class="resource"><a href="https://findahelpline.com">Find A Helpline</a></li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇲🇽 </span><span data-l="en">Mexico</span><span data-l="es">México</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://help.unhcr.org/mexico/">UNHCR Mexico</a></li>
+                  <li><a href="https://mexico.iom.int/">IOM Mexico</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇺🇸 </span><span data-l="en">United States</span><span data-l="es">Estados Unidos</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://www.immigrantjustice.org/">NIJC</a></li>
+                  <li><a href="https://www.immigrationadvocates.org/nonprofit/legaldirectory/">Immigration Legal Directory</a></li>
+                  <li><a href="https://www.usa.gov/immigration-help">USA.gov Immigration Help</a></li>
+                  <li><a href="https://www.crisistextline.org/">Crisis Text Line</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇨🇦 </span><span data-l="en">Canada</span><span data-l="es">Canadá</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://kidshelpphone.ca/">Kids Help Phone</a></li>
+                  <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/youth-services.html">IRCC Youth Services</a></li>
+                  <li><a href="https://help.unhcr.org/canada/">UNHCR Canada</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇬🇧 </span><span data-l="en">United Kingdom</span><span data-l="es">Reino Unido</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://www.refugeecouncil.org.uk/">Refugee Council</a></li>
+                  <li><a href="https://www.childline.org.uk/">Childline</a></li>
+                  <li><a href="https://www.coram.org.uk/">Coram Children's Legal Centre</a></li>
+                  <li><a href="https://www.gov.uk/asylum-helplines">UK Asylum Helplines</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇦🇺 </span><span data-l="en">Australia</span><span data-l="es">Australia</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://kidshelpline.com.au/">Kids Helpline</a></li>
+                  <li><a href="https://help.unhcr.org/australia/">UNHCR Australia</a></li>
+                  <li><a href="https://www.racs.org.au/">RACS</a></li>
+                  <li><a href="https://youthlaw.asn.au/">Youthlaw</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇩🇪 </span><span data-l="en">Germany</span><span data-l="es">Alemania</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://help.unhcr.org/germany/">UNHCR Germany</a></li>
+                  <li><a href="https://www.bamf.de/">BAMF</a></li>
+                  <li><a href="https://www.asyl.net/">Informationsverbund Asyl und Migration</a></li>
+                </ul>
+              </details>
+            </li>
+            <li class="resource">
+              <details class="country-details">
+                <summary><span aria-hidden="true">🇪🇸 </span><span data-l="en">Spain</span><span data-l="es">España</span></summary>
+                <ul class="contact-list">
+                  <li><a href="https://help.unhcr.org/spain/">ACNUR España</a></li>
+                  <li><a href="https://www.cear.es/">CEAR</a></li>
+                  <li><a href="https://www.accem.es/">Accem</a></li>
+                  <li><a href="https://www.redacoge.org/">Red Acoge</a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel" id="panel-talk" role="tabpanel" aria-labelledby="tab-talk" tabindex="0" hidden>
+          <h2><span data-l="en">Talk to us</span><span data-l="es">Háblanos</span></h2>
+          <p><span data-l="en">Want to say hi, share an idea, or tell us something the site is missing? Write to the shooting stars team:</span><span data-l="es">¿Quieres saludar, compartir una idea o contarnos algo que le falta a la web? Escríbele al equipo de shooting stars:</span></p>
+          <ul class="resource-list">
+            <li class="resource">
+              <h3><a href="mailto:milodeveplopment@gmail.com">milodeveplopment@gmail.com</a></h3>
+              <p><span data-l="en">We usually respond within 3 days.</span><span data-l="es">Solemos responder en un plazo de 3 días.</span></p>
+            </li>
+          </ul>
+          <p class="notice"><span data-l="en">We’re a small team, not a crisis service. If you need help right now, please use the <a href="#hotlines" data-open-tab="hotlines">helplines</a>.</span><span data-l="es">Somos un equipo pequeño, no un servicio de crisis. Si necesitas ayuda ahora mismo, usa las <a href="#hotlines" data-open-tab="hotlines">líneas de ayuda</a>.</span></p>
+        </section>
+      </div>
+    </div>
+
+    <h2 class="section-title"><span data-l="en">articles</span><span data-l="es">artículos</span></h2>
+    <div class="cards">
+      <div class="card">
+        <h3><span data-l="en">how to ask for help</span><span data-l="es">cómo pedir ayuda</span></h3>
+        <p><span data-l="en">What to say when you don’t know what to say.</span><span data-l="es">Qué decir cuando no sabes qué decir.</span></p>
+        <span data-l="en" class="tag soon">coming soon</span><span data-l="es" class="tag soon">próximamente</span>
+      </div>
+      <div class="card">
+        <h3><span data-l="en">what happens when you call a helpline</span><span data-l="es">qué pasa cuando llamas a una línea de ayuda</span></h3>
+        <p><span data-l="en">A step-by-step look, so it feels less scary.</span><span data-l="es">Paso a paso, para que dé menos miedo.</span></p>
+        <span data-l="en" class="tag soon">coming soon</span><span data-l="es" class="tag soon">próximamente</span>
+      </div>
+      <div class="card">
+        <h3><span data-l="en">talking to your family</span><span data-l="es">hablar con tu familia</span></h3>
+        <p><span data-l="en">When the people you moved with don’t feel the same way.</span><span data-l="es">Cuando las personas con las que te mudaste no sienten lo mismo.</span></p>
+        <span data-l="en" class="tag soon">coming soon</span><span data-l="es" class="tag soon">próximamente</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer page">
+    <p class="safety"><span data-l="en">In danger right now? Call your local emergency number. More help is on the <a href="support.html#hotlines">support page</a>.</span><span data-l="es">¿Estás en peligro ahora mismo? Llama al número de emergencias de tu país. Encuentra más ayuda en la <a href="support.html#hotlines">página de apoyo</a>.</span></p>
+    <p><span data-l="en">made with ♡ for every shooting star</span><span data-l="es">hecho con ♡ para cada estrella fugaz</span></p>
+    <p>© <span data-year>2026</span> shooting stars</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
