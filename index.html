@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="shooting stars ★ a support website just for you" data-title-es="shooting stars ★ una web de apoyo hecha para ti">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shooting stars ★ a support website just for you</title>
+  <script>
+    /* pick the language before the page draws, so it never flickers */
+    try {
+      var l = localStorage.getItem("ss-lang") || (navigator.language || "").slice(0, 2);
+      if (l === "es") document.documentElement.lang = "es";
+    } catch (e) {}
+  </script>
+  <meta name="description" content="A little webspace for migrant teens to breathe, to feel seen, and to keep moving forward.">
+  <meta name="theme-color" content="#2a0b45">
+  <link rel="icon" href="assets/img/sparkle.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/kiwisoda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-l="en">skip to content</span><span data-l="es">ir al contenido</span></a>
+
+  <header class="home-header page">
+    <div class="home-top">
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </div>
+    <h1><img class="banner" src="assets/img/banner.webp" width="1046" height="238" alt="shooting stars"></h1>
+    <p class="tagline"><span data-l="en">a support website just for you</span><span data-l="es">una web de apoyo hecha para ti</span></p>
+    <img class="garland home-garland" src="assets/img/star-garland.svg" alt="" width="1200" height="130">
+  </header>
+
+  <main id="main" class="home-grid page">
+    <nav class="directory" aria-labelledby="dir-title">
+      <span class="planet planet-blue" aria-hidden="true"></span>
+      <h2 id="dir-title"><span data-l="en">Directory</span><span data-l="es">Directorio</span></h2>
+      <ul>
+        <li><a href="self-care.html"><span data-l="en">Self-care</span><span data-l="es">Autocuidado</span></a></li>
+        <li><a href="healing.html"><span data-l="en">Healing</span><span data-l="es">Sanar</span></a></li>
+        <li><a href="awareness.html"><span data-l="en">Awareness</span><span data-l="es">Conciencia</span></a></li>
+        <li><a href="one-way-ticket.html"><span data-l="en">One way ticket</span><span data-l="es">Boleto de ida</span></a></li>
+      </ul>
+      <span class="planet planet-pink" aria-hidden="true"></span>
+    </nav>
+
+    <section class="intro-card" aria-labelledby="welcome">
+      <h2 id="welcome"><span data-l="en">Welcome to shooting stars!</span><span data-l="es">¡Te damos la bienvenida a shooting stars!</span></h2>
+      <p data-l="en">If you’ve ever felt lost between places, languages, or versions of yourself… you’re not alone.</p>
+      <p data-l="es">Si alguna vez sentiste que te perdías entre lugares, idiomas o versiones de ti… no eres la única persona que se siente así.</p>
+      <p data-l="en">This is a little webspace made for migrant teens: a place to breathe, to feel seen, and to remember that even in the dark, you’re still moving forward.</p>
+      <p data-l="es">Este es un pequeño espacio web hecho para adolescentes migrantes: un lugar para respirar, para sentir que alguien te ve, y para recordar que incluso en la oscuridad, sigues avanzando.</p>
+      <img class="cloud" src="assets/img/cloud.webp" alt="" width="1000" height="520">
+    </section>
+
+    <aside class="actions" aria-label="Quick links" data-i18n-attrs="aria-label" data-en-aria-label="Quick links" data-es-aria-label="Accesos rápidos">
+      <a class="btn btn-cream" href="support.html"><span data-l="en">support</span><span data-l="es">apoyo</span></a>
+      <a class="btn btn-plum" href="my-story.html"><span data-l="en">share your story</span><span data-l="es">comparte tu historia</span></a>
+      <button class="btn btn-peach" type="button" data-luv><span data-l="en">luv this page ♡</span><span data-l="es">amo esta página ♡</span></button>
+      <p class="luv-count" data-luv-count aria-live="polite"></p>
+    </aside>
+  </main>
+
+  <footer class="site-footer page">
+    <p class="safety"><span data-l="en">In danger right now? Call your local emergency number. More help is on the <a href="support.html#hotlines">support page</a>.</span><span data-l="es">¿Estás en peligro ahora mismo? Llama al número de emergencias de tu país. Encuentra más ayuda en la <a href="support.html#hotlines">página de apoyo</a>.</span></p>
+    <p><span data-l="en">made with ♡ for every shooting star</span><span data-l="es">hecho con ♡ para cada estrella fugaz</span></p>
+    <p>© <span data-year>2026</span> shooting stars</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

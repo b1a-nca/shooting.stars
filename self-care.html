@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="self-care ★ shooting stars" data-title-es="autocuidado ★ shooting stars">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>self-care ★ shooting stars</title>
+  <script>
+    /* pick the language before the page draws, so it never flickers */
+    try {
+      var l = localStorage.getItem("ss-lang") || (navigator.language || "").slice(0, 2);
+      if (l === "es") document.documentElement.lang = "es";
+    } catch (e) {}
+  </script>
+  <meta name="description" content="Small ways to look after yourself when everything around you is new.">
+  <meta name="theme-color" content="#2a0b45">
+  <link rel="icon" href="assets/img/sparkle.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/kiwisoda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="nebula">
+  <a class="skip-link" href="#main"><span data-l="en">skip to content</span><span data-l="es">ir al contenido</span></a>
+  <header class="topbar page">
+    <a class="home-link" href="index.html">shooting stars</a>
+    <div class="topbar-right">
+      <nav aria-label="Main" data-i18n-attrs="aria-label" data-en-aria-label="Main" data-es-aria-label="Principal">
+        <ul>
+          <li><a href="my-story.html"><span data-l="en">my story</span><span data-l="es">mi historia</span></a></li>
+          <li><a href="support.html"><span data-l="en">support</span><span data-l="es">apoyo</span></a></li>
+          <li><a href="self-care.html" aria-current="page"><span data-l="en">self-care</span><span data-l="es">autocuidado</span></a></li>
+          <li><a href="healing.html"><span data-l="en">healing</span><span data-l="es">sanar</span></a></li>
+          <li><a href="awareness.html"><span data-l="en">awareness</span><span data-l="es">conciencia</span></a></li>
+          <li><a href="one-way-ticket.html"><span data-l="en">one way ticket</span><span data-l="es">boleto de ida</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <header class="article-header">
+      <img class="silver-star" src="assets/img/silver-star.svg" alt="" width="260" height="240">
+      <h1><span data-l="en">Self-care</span><span data-l="es">Autocuidado</span></h1>
+      <p class="hub-intro"><span data-l="en">Small ways to look after yourself when everything around you is new.</span><span data-l="es">Pequeñas formas de cuidarte cuando todo a tu alrededor es nuevo.</span></p>
+    </header>
+
+    <div class="cards">
+      <a class="card" href="article-template.html">
+        <h3><span data-l="en">small things that help</span><span data-l="es">pequeñas cosas que ayudan</span></h3>
+        <p><span data-l="en">Tiny habits for the days that feel too big.</span><span data-l="es">Pequeños hábitos para los días que se sienten demasiado grandes.</span></p>
+        <span data-l="en" class="tag">read ✦</span><span data-l="es" class="tag">leer ✦</span>
+      </a>
+      <div class="card">
+        <h3><span data-l="en">rest is allowed</span><span data-l="es">descansar también cuenta</span></h3>
+        <p><span data-l="en">Why slowing down isn’t falling behind.</span><span data-l="es">Por qué ir más lento no es quedarse atrás.</span></p>
+        <span data-l="en" class="tag soon">coming soon</span><span data-l="es" class="tag soon">próximamente</span>
+      </div>
+      <div class="card">
+        <h3><span data-l="en">keeping your roots close</span><span data-l="es">mantener tus raíces cerca</span></h3>
+        <p><span data-l="en">Food, music and words that bring home with you.</span><span data-l="es">Comida, música y palabras que llevan tu hogar contigo.</span></p>
+        <span data-l="en" class="tag soon">coming soon</span><span data-l="es" class="tag soon">próximamente</span>
+      </div>
+    </div>
+
+    <div class="article-actions">
+      <a class="btn btn-plum" href="support.html"><span data-l="en">support</span><span data-l="es">apoyo</span></a>
+      <a class="btn btn-cream" href="my-story.html"><span data-l="en">share your story</span><span data-l="es">comparte tu historia</span></a>
+    </div>
+  </main>
+
+  <footer class="site-footer page">
+    <p class="safety"><span data-l="en">In danger right now? Call your local emergency number. More help is on the <a href="support.html#hotlines">support page</a>.</span><span data-l="es">¿Estás en peligro ahora mismo? Llama al número de emergencias de tu país. Encuentra más ayuda en la <a href="support.html#hotlines">página de apoyo</a>.</span></p>
+    <p><span data-l="en">made with ♡ for every shooting star</span><span data-l="es">hecho con ♡ para cada estrella fugaz</span></p>
+    <p>© <span data-year>2026</span> shooting stars</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
